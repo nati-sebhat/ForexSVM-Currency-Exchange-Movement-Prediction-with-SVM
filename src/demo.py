@@ -9,6 +9,8 @@ import numpy as np
 import joblib
 from sklearn.preprocessing import StandardScaler
 
+import utils.transport
+import utils.session
 REPO_ROOT = Path(__file__).resolve().parents[1]
 MODELS_DIR = REPO_ROOT / 'models'
 
